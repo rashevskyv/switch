@@ -9,7 +9,7 @@
 {% endif %}
 
 {% assign raw_title = page.seo_title | default: page.title | default: site.title %}
-{% if is_home %}
+{% if is_home or page.seo_title %}
   {% assign seo_title = raw_title %}
 {% else %}
   {% assign seo_title = raw_title | append: " " | append: site.title_separator | append: " " | append: site.title %}

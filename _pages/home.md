@@ -7,7 +7,7 @@ permalink: /
 title: "Прошивка Nintendo Switch"
 excerpt: "Повний український гайд від автора збірки Kefir"
 seo_title: "Прошивка Nintendo Switch українською — гайд Kefir від автора"
-description: "Прошивка Nintendo Switch і нінтендо світч українською: покроковий гайд від автора збірки Kefir (xHR). Вибір методу, бекап NAND, EmuNAND, Homebrew, оновлення."
+description: "Прошивка Nintendo Switch українською: покроковий гайд від автора збірки Kefir (xHR). Не хочете самі — прошию за вас: чіпування від 2 000 грн, доставка Новою Поштою, гарантія 1 рік."
 author_profile: true
 header:	
   overlay_color: "#5e616c"
@@ -36,7 +36,10 @@ header:
 
 ## Я не хочу прошивати приставку сам
 
-+ Ви можете прошити приставку [в мене (автора цього гайда та прошивки кефір)](https://t.me/xhrxhrxhr){:target="_blank"}
+Де прошити Nintendo Switch, якщо не хочете робити це самі? У мене, автора цього гайда і збірки Kefir. Я чіпую Switch V1, V2, Lite і OLED чипом PicoFly: від 2 000 грн, гарантія 1 рік, робота 1–2 дні. Консоль надсилаєте Новою Поштою з будь-якого міста України.
+
++ [Прошити Nintendo Switch у автора: ціни та умови](https://shop.customfw.xyz/chip){:target="_blank"}
++ Написати мені напряму: [Telegram @xhrxhrxhr](https://t.me/xhrxhrxhr){:target="_blank"}
 + Ви можете купити вже прошиту приставку [в моєму магазині](https://shop.customfw.xyz/){:target="_blank"}
 + Якщо у вас виникли труднощі при прошивці або потрібна допомога у виборі приставки - звертайтеся до [групи](https://t.me/kefir_ukr){:target="_blank"}
 
