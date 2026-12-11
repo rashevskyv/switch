@@ -8,74 +8,16 @@ redirect_from:
   - /uk/lanplay/
 lang: uk
 permalink: /lanplay
-title: Онлайн на прошитій консолі (Nextendo, LAN Play)
+title: Онлайн на прошитій консолі (LAN Play)
 author_profile: true
 ---
 {% include toc title="Розділи" %}
 
 На прошитій приставці за гру онлайн через сервери Nintendo бан прилітає дуже швидко. Сервери Nintendo знають, куплена ваша гра чи ні. Кожен картридж теж має унікальний ідентифікатор. Якщо з картриджа знято дамп, усі, хто вийде з цього образу онлайн, матимуть однаковий ідентифікатор. Це призведе до бану картриджа та його користувачів.
 
-Тому в Kefir сервери Nintendo в EmuNAND заблоковані. Грати онлайн на прошитій консолі можна двома способами:
+Тому в Kefir сервери Nintendo в EmuNAND заблоковані. Грати онлайн на прошитій консолі можна через **[LAN Play](#lan-play)**: це локальна мережева гра через сервер-посередник. Потрібен ПК, і з іншими гравцями треба домовлятися заздалегідь.
 
-* **[Nextendo Network](#nextendo-network)** — незалежні онлайн-сервери для підтримуваних ігор. Kefir Hub вмикає їх одним перемикачем. Це найпростіший спосіб.
-* **[LAN Play](#lan-play)** — локальна мережева гра через сервер-посередник. Потрібен ПК, і з іншими гравцями треба домовлятися заздалегідь.
-
-## Nextendo Network
-
-[Nextendo Network](https://nextendo.network){:target="_blank"} — незалежні сервери, які замінюють онлайн-сервіси Nintendo для підтримуваних ігор. Kefir Hub має вбудовані налаштування з проєкту [Prelude-Nextendo](https://git.nextendo.network/NextendoNetwork/Prelude-Nextendo){:target="_blank"}. Окремий застосунок Prelude не потрібен.
-
-* Замість облікового запису Nintendo використовується обліковий запис Nextendo. Він безкоштовний. Підписка Nintendo Switch Online не потрібна
-* Консоль не з'єднується з серверами Nintendo
-* Ви граєте з іншими гравцями Nextendo: на прошитих Switch і в емуляторах Ryujinx та Citron
-
-### Що знадобиться
-
-* Свіжа версія {% include abbr/kefir_addr.txt %} з Kefir Hub
-* {% include abbr/emunand.md abbr="EmuNAND" %}. Nextendo працює в EmuNAND
-* Інтернет у EmuNAND: Wi-Fi або LAN підключено, режим польоту вимкнено
-* Обліковий запис Nextendo. Створіть його на [сайті Nextendo](https://nextendo.network/register.html){:target="_blank"}
-* Гра зі [списку підтримуваних](#підтримувані-ігри). Деяким іграм потрібна певна версія
-
-### Увімкніть Nextendo
-
-1. Завантажте консоль в EmuNAND і запустіть Kefir Hub
-1. Відкрийте **Інструменти** → **Налаштування Кефіра** → **Nextendo**
-1. Виберіть **Nextendo на emuMMC** і натисніть {% include /inc/btn.txt btn="A" %}
-1. Утримуйте {% include /inc/btn.txt btn="A" %}, доки смуга не заповниться
-	* Kefir Hub налаштує Nextendo. Якщо він змінив файли, консоль перезавантажиться
-1. Прив'яжіть консоль до свого облікового запису Nextendo. Як це зробити, описано в [посібнику Nextendo в Discord](https://discord.gg/XPfeCMwnzQ){:target="_blank"}
-1. Запустіть підтримувану гру і виберіть онлайн-гру в її меню, як зазвичай
-
-Щоб вимкнути Nextendo, вимкніть той самий перемикач **Nextendo на emuMMC**.
-
-{% capture notice-nextendo %}
-**Якщо Nextendo не працює**
-
-* **Стан: Немає патча для цієї прошивки.** Цей Kefir Hub ще не має патча для вашої системної прошивки. Kefir Hub оновлюється сам, коли Prelude-Nextendo додає патч. Новий Kefir для цього не потрібен
-* **Стан: Не використовується.** Консоль завантажена не в EmuNAND. Завантажтеся в EmuNAND
-* Якщо ви раніше користувалися застосунком Prelude, Kefir Hub замінить його файл hosts своїм, коли ви ввімкнете Nextendo
-{% endcapture %}
-<div class="notice--info">{{ notice-nextendo | markdownify }}</div>
-
-### Підтримувані ігри
-
-{% assign nx = site.data.nextendo_games %}
-Список береться із сайту [Nextendo Network](https://nextendo.network){:target="_blank"} під час кожного оновлення цього посібника, а також автоматично раз на добу. **Готово** означає, що онлайн цієї гри працює повністю. Відсоток показує, яка частина онлайну працює зараз. Найновіший стан та кількість гравців онлайн дивіться на [сайті Nextendo](https://nextendo.network){:target="_blank"}.
-
-{% if nx %}
-{% spoiler Список ігор Nextendo: {{ nx.games.size }}, станом на {{ nx.updated | date: "%d.%m.%Y" }} %}
-| Гра | Стан | Що працює (англійською) |
-|---|---|---|
-{% for g in nx.games %}| {{ g.name | replace: "|", "\|" }} | {% if g.pct == nil %}Перевіряється{% elsif g.pct >= 100 %}**Готово**{% else %}{{ g.pct }}%{% endif %} | {{ g.detail | replace: "|", "\|" }} |
-{% endfor %}
-{% endspoiler %}
-{% endif %}
-
-### Nextendo на SysNAND (Semi-stock)
-
-Поки ввімкнено Semi-stock, на сторінці **Nextendo** з'являється перемикач **Nextendo на sysNAND (Semi-stock)**. За замовчуванням він вимкнений.
-
-Semi-stock призначений для офіційного онлайну Nintendo. Якщо ввімкнути цей перемикач, сервіси Nintendo спрямовуються на Nextendo, тому eShop та інші офіційні онлайн-функції можуть перестати працювати. Захисту PRODINFO в Semi-stock немає.
+**Nextendo Network більше не працює.** Nintendo закрила проєкт через DMCA. Kefir Hub більше не має пункту **Nextendo** і сам прибирає файли Nextendo з карти пам'яті.
 {: .notice--warning}
 
 ## LAN Play

@@ -18,7 +18,7 @@ faqs:
   - q: "Як оновити Kefir прямо на консолі?"
     a: "Через Kefir Hub — головний застосунок збірки. На консолі з інтернетом відкрийте Kefir Hub → Інструменти → Оновлювач прогорніть список змін на вкладці Kefir до кінця й натисніть «Оновити»."
   - q: "Kefir — це прошивка?"
-    a: "Ні. Це збірка: форк Atmosphere (Kefirosphere), hekate, Kefir Hub, DBI, скрипти встановлення. Автор — xHR, гайд — switch.customfw.xyz."
+    a: "Ні. Це збірка: форк Atmosphere (Kefirosphere), hekate, Kefir Hub, скрипти встановлення. Автор — xHR, гайд — switch.customfw.xyz."
 ---
 
 {% include toc title="Розділи" %}
@@ -61,7 +61,6 @@ faqs:
   * [TegraExplorer](https://github.com/rashevskyv/TegraExplorer/){:target="_blank"} - файловий менеджер для Switch у вигляді пейлоада. Аналог GodMode9 для 3DS
 5. **Встановлене Homebrew**
   * **[Kefir Hub](/hbl){:target="_blank"}** - головний застосунок збірки: запуск homebrew, [встановлення ігор](/games){:target="_blank"} (з карти пам'яті, по USB, MTP і мережі), [резервне копіювання збережень](/backup-saves){:target="_blank"}, [чити](/cheats){:target="_blank"}, теми, профілі користувачів і [прив'язка облікового запису](/link-account){:target="_blank"}, [оновлення kefir і прошивки](/update-fw){:target="_blank"}, файловий менеджер, [доступ до карти пам'яті з ПК](/ftp){:target="_blank"}. Замінив Sphaira, Kefir Updater, Daybreak, Linkalho і пакети Ultrahand з налаштуваннями, програмами, темами й перекладом. [Документація]({{ site.kefir_hub_docs }}/uk/){:target="_blank"}
-  * [DBI](https://github.com/rashevskyv/dbi){:target="_blank"} - програма для [встановлення ігор](/games){:target="_blank"} по USB або з карти пам'яті
   * [NXThemes Installer](https://github.com/exelix11/SwitchThemeInjector){:target="_blank"} - менеджер кастомних тем (теми завантажуються через Kefir Hub, а застосовуються тут)
   * [NX-Activity-Log](https://github.com/aoihera/NX-Activity-Log/releases/tag/1.5.8.a){:target="_blank"} — журнал ігрової активності: час у іграх, графіки, іконки з Atmosphere (`1.5.8.a`)
 6. **Встановлені модулі**. Модулі - це додаткові компоненти, що працюють всередині Atmosphere і дозволяють робити різні круті штуки, наприклад, використання xbox-сумісних контролерів, емуляцію amiibo, розгін тощо. На жаль, SX OS модулі не підтримує
@@ -76,7 +75,7 @@ faqs:
       - [ovlEdiZon.ovl](https://github.com/proferabg/EdiZon-Overlay/releases){:target="_blank"} - Модуль для [використання читів](/cheats){:target="_blank"}
       - [ovlSysmodules.ovl](https://github.com/WerWolv/ovl-sysmodules/){:target="_blank"} - Модуль для вмикання та вимикання встановлених системних модулів (наприклад, розгін, emuuibo тощо). Те саме можна зробити в Kefir Hub: **Інструменти** → **Інструменти** → **Керування модулями**
 
-Ігри встановлює Kefir Hub. DBI теж є у складі збірки і знадобиться лише для функцій, яких у Kefir Hub немає. Tinfoil застарів ([архівна сторінка](/tinfoil)).
+Ігри встановлює Kefir Hub. DBI більше не входить до збірки. Встановлений DBI лишається на карті пам'яті. Якщо вам потрібна функція, якої в Kefir Hub немає, встановіть DBI будь-якою мовою: **Kefir Hub** → **Інструменти** → **Додаткові програми** → **DBI**. Про функції, яких вам бракує в Kefir Hub, напишіть в [Issues](https://github.com/rashevskyv/kefir-hub/issues){:target="_blank"}. Tinfoil застарів ([архівна сторінка](/tinfoil)).
 {: .notice--info}
 
 {% endspoiler %}

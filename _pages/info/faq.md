@@ -248,7 +248,7 @@ NAND шифрується унікальним для кожної консол�
 {% endspoiler %}
 
 {% spoiler Чи можна грати онлайн?  %}
-Так. Якщо зробити на приставці [EmuNAND](/emunand){:target="_blank"}, ви зможете грати онлайн в офіційній прошивці. В EmuNAND підтримувані ігри можуть грати онлайн через [Nextendo Network](/lanplay#nextendo-network){:target="_blank"}: Kefir Hub вмикає його одним перемикачем. Ще один спосіб — [LAN Play](/lanplay#lan-play){:target="_blank"}.
+Так. Якщо зробити на приставці [EmuNAND](/emunand){:target="_blank"}, ви зможете грати онлайн в офіційній прошивці. В EmuNAND деякі ігри можуть грати через [LAN Play](/lanplay#lan-play){:target="_blank"}.
 
 {% endspoiler %}
 
